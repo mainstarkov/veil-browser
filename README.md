@@ -49,3 +49,14 @@ npm test
 Подать заявку можно через [форму в Issues](https://github.com/mainstarkov/veil-browser/issues/new?template=team-application.yml). После одобрения владелец проекта выдаст доступ к репозиторию.
 
 Правила участия находятся в [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Демо и адрес запуска
+
+[Открыть GitHub Pages](https://mainstarkov.github.io/veil-browser/).
+
+Фронтенд: http://localhost:3000. API: http://localhost:8080 после запуска Go-сервера по инструкции.
+
+```sh
+npm install
+npm run dev
+```
