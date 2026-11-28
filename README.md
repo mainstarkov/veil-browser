@@ -1,5 +1,7 @@
 # Veil Browser
 
+**[Попробовать демо](https://mainstarkov.github.io/veil-browser/)**
+
 Веб-прототип интерфейса браузера с вкладками и временными сессиями. Есть отдельный Go API для работы с сессиями.
 
 [Открыть демо](https://mainstarkov.github.io/veil-browser/)
